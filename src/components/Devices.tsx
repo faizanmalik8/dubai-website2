@@ -46,16 +46,16 @@ export default function Devices() {
 
           <div className={`reveal ${isIntersecting ? 'active' : ''} ${styles.imageGrid}`} style={{ transitionDelay: '0.4s' }}>
             <div className={styles.imageWrapper}>
-              <Image src="/tv1.webp" alt="Smart TV Compatibility" fill />
+              <Image src="/tv1.webp" alt="Smart TV Compatibility" fill sizes="(max-width: 992px) 50vw, 25vw" />
             </div>
             <div className={styles.imageWrapper}>
-              <Image src="/tv2.webp" alt="Firestick Compatibility" fill />
+              <Image src="/tv2.webp" alt="Firestick Compatibility" fill sizes="(max-width: 992px) 50vw, 25vw" />
             </div>
             <div className={styles.imageWrapper}>
-              <Image src="/tv3.webp" alt="Apple TV Compatibility" fill />
+              <Image src="/tv3.webp" alt="Apple TV Compatibility" fill sizes="(max-width: 992px) 50vw, 25vw" />
             </div>
             <div className={styles.imageWrapper}>
-              <Image src="/tv4.webp" alt="Mobile Devices Compatibility" fill />
+              <Image src="/tv4.webp" alt="Mobile Devices Compatibility" fill sizes="(max-width: 992px) 50vw, 25vw" />
             </div>
           </div>
         </div>

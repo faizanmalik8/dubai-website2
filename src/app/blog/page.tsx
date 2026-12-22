@@ -54,7 +54,7 @@ export default function Blog() {
           }}>
             <Link href={`/blog/${post.slug}`}>
               <div style={{ position: 'relative', width: '100%', height: '220px' }}>
-                <Image src={post.image} alt={post.title} fill style={{ objectFit: 'cover' }} />
+                <Image src={post.image} alt={post.title} fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" style={{ objectFit: 'cover' }} />
               </div>
               <div style={{ padding: '2rem' }}>
                 <p style={{ color: 'var(--color-primary)', fontSize: '0.9rem', marginBottom: '0.5rem', fontWeight: 600 }}>{post.date}</p>

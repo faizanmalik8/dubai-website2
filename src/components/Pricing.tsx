@@ -3,7 +3,7 @@ import { useState } from 'react';
 import styles from './Pricing.module.css';
 import { useIntersectionObserver } from '../hooks/useIntersectionObserver';
 
-const WHATSAPP_NUMBER = '1234567890';
+const WHATSAPP_NUMBER = '447412300833';
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=I%20want%20to%20buy%20the%20`;
 
 const standardPlans = [

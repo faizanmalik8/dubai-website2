@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import styles from './Hero.module.css';
 
-const WHATSAPP_NUMBER = '1234567890'; // Replace with actual WhatsApp number
+const WHATSAPP_NUMBER = '447412300833';
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`;
 
 export default function Hero() {
@@ -12,6 +12,7 @@ export default function Hero() {
           src="/hero.webp" 
           alt="IPTV Dubai Hero Background" 
           fill
+          sizes="100vw"
           priority
         />
       </div>

@@ -2,7 +2,7 @@
 import styles from './WhyChooseService.module.css';
 import { useIntersectionObserver } from '../hooks/useIntersectionObserver';
 
-const WHATSAPP_NUMBER = '1234567890';
+const WHATSAPP_NUMBER = '447412300833';
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=I%20want%20to%20Watch%20Now`;
 
 export default function WhyChooseService() {

@@ -3,7 +3,7 @@ import Image from 'next/image';
 import styles from './Carousel.module.css';
 import { useIntersectionObserver } from '../hooks/useIntersectionObserver';
 
-const WHATSAPP_NUMBER = '1234567890';
+const WHATSAPP_NUMBER = '447412300833';
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=I%20want%20to%20Buy%20Now`;
 
 export default function Carousel() {
